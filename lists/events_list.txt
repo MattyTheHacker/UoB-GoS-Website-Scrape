@@ -1,73 +1,9 @@
 {'id': '10692', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/10692/', 'title': 'Valefest 2025'}
 {'id': '12964', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/12964/', 'title': 'Sorry, there was a problem'}
-{'id': '13807', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13807/', 'title': 'Sorry, there was a problem'}
-{'id': '13821', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13821/', 'title': 'Sorry, there was a problem'}
-{'id': '13825', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13825/', 'title': 'Sorry, there was a problem'}
-{'id': '13826', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13826/', 'title': 'Sorry, there was a problem'}
-{'id': '13827', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13827/', 'title': 'Sorry, there was a problem'}
-{'id': '13828', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13828/', 'title': 'Sorry, there was a problem'}
-{'id': '13829', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13829/', 'title': 'Sorry, there was a problem'}
-{'id': '13848', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13848/', 'title': 'Umbrella Sexual Health Stall'}
-{'id': '13849', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13849/', 'title': 'Umbrella Sexual Health Stall'}
-{'id': '13850', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13850/', 'title': 'Umbrella Sexual Health Stall'}
-{'id': '13851', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13851/', 'title': 'Umbrella Sexual Health Stall'}
-{'id': '13854', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13854/', 'title': 'Sports Night'}
-{'id': '13897', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13897/', 'title': 'CANCELLED - Umbrella Sexual Health Stall'}
-{'id': '13900', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13900/', 'title': 'Umbrella Sexual Health Stall'}
-{'id': '13901', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13901/', 'title': 'Umbrella Sexual Health Stall'}
-{'id': '13902', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13902/', 'title': 'Sorry, there was a problem'}
-{'id': '13903', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13903/', 'title': 'MedSoc Societies Fair 2026'}
-{'id': '13904', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13904/', 'title': 'Societies Fair Day 1'}
-{'id': '13905', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13905/', 'title': 'Societies Fair Day 2'}
-{'id': '13907', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13907/', 'title': 'Give It A Go Fair'}
-{'id': '13909', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13909/', 'title': 'Sorry, there was a problem'}
-{'id': '13910', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13910/', 'title': 'Sorry, there was a problem'}
-{'id': '13911', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13911/', 'title': 'Crafternoon'}
-{'id': '13912', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13912/', 'title': 'Calm and Connect'}
-{'id': '13913', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13913/', 'title': "International Students' Meet & Greet"}
-{'id': '13914', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13914/', 'title': 'Cheese & Wine Social for Postgraduate & Mature Students'}
-{'id': '13916', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13916/', 'title': 'Coffee, Cake and Chat: Mature, Parent and Carer Student Social'}
-{'id': '13917', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13917/', 'title': 'Commuter Students Social'}
-{'id': '13918', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13918/', 'title': 'Student Login'}
-{'id': '13942', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13942/', 'title': 'FAB: Opening Night ft Hacker T Dog'}
-{'id': '13943', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13943/', 'title': 'FAB: Moving In Party ft Harry Styles Tribute Act'}
-{'id': '13944', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13944/', 'title': 'Bingo Bonanza'}
-{'id': '13945', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13945/', 'title': 'Whatever Oasis'}
-{'id': '13947', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13947/', 'title': 'Indie After Party'}
-{'id': '13948', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13948/', 'title': "Joe's Big Quiz"}
-{'id': '13949', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13949/', 'title': 'Red Rodeo Club'}
-{'id': '13950', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13950/', 'title': 'Fusion Global Music Night'}
-{'id': '13951', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13951/', 'title': 'FAB: Y2K'}
-{'id': '13952', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13952/', 'title': 'Vibes Only RnB Day Party'}
-{'id': '13953', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13953/', 'title': 'Welcome Ball ft Marvin Humes'}
-{'id': '13954', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13954/', 'title': 'Bingo Bonanza'}
-{'id': '13966', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13966/', 'title': "Joe's Big Quiz"}
-{'id': '13980', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13980/', 'title': 'Sorry, there was a problem'}
-{'id': '13981', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13981/', 'title': 'Consent & Bystander Intervention Workshop'}
-{'id': '13982', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13982/', 'title': 'Sorry, there was a problem'}
-{'id': '13983', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13983/', 'title': 'Consent & Bystander Intervention Workshop'}
-{'id': '13984', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13984/', 'title': 'Sorry, there was a problem'}
-{'id': '13985', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13985/', 'title': 'Sorry, there was a problem'}
-{'id': '13987', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13987/', 'title': 'Flat Chats (The Vale)'}
-{'id': '13988', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13988/', 'title': 'Flat Chats (Selly Oak)'}
-{'id': '13989', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13989/', 'title': 'Flat Chats (Pritchatts Park)'}
-{'id': '13990', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13990/', 'title': 'Welcome Flat Chats (The Vale)'}
-{'id': '13991', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13991/', 'title': 'Sorry, there was a problem'}
-{'id': '13992', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13992/', 'title': 'Welcome Flat Chats (Pritchatts Park)'}
-{'id': '13993', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13993/', 'title': 'Housemate Finder (Selly Oak)'}
-{'id': '13994', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13994/', 'title': 'Housemate Finder (The Vale)'}
-{'id': '13995', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13995/', 'title': 'Housemate Finder (Pritchatts Park)'}
-{'id': '13996', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13996/', 'title': 'Sorry, there was a problem'}
-{'id': '13997', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13997/', 'title': 'Sorry, there was a problem'}
-{'id': '13998', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13998/', 'title': 'Sorry, there was a problem'}
-{'id': '13999', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13999/', 'title': 'Community Breakfast (Selly Oak)'}
-{'id': '14000', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/14000/', 'title': 'Community Breakfast (The Vale)'}
-{'id': '14002', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/14002/', 'title': 'Sorry, there was a problem'}
-{'id': '14004', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/14004/', 'title': "Paint 'n' Sip"}
-{'id': '14005', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/14005/', 'title': 'Sorry, there was a problem'}
-{'id': '14006', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/14006/', 'title': 'Umbrella Sexual Health Stall'}
-{'id': '14009', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/14009/', 'title': 'Community Coffee Morning'}
-{'id': '14010', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/14010/', 'title': 'Plant Pots and Pastries'}
-{'id': '14017', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/14017/', 'title': 'Community Breakfast - World Mental Health Day Special'}
-{'id': '14018', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/14018/', 'title': 'Community Breakfast'}
-{'id': '14019', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/14019/', 'title': 'Community Breakfast - Employability Week Edition!'}
+{'id': '13864', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13864/', 'title': 'Sports Night 2nd Dec 2026'}
+{'id': '13865', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13865/', 'title': 'Sports Night 9th Dec 2026'}
+{'id': '13963', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13963/', 'title': 'Christmas Bingo Bonanza'}
+{'id': '13965', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13965/', 'title': 'Student Login'}
+{'id': '13975', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13975/', 'title': "Joe's Big Christmas Quiz"}
+{'id': '13977', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/13977/', 'title': 'Student Login'}
+{'id': '14025', 'organisation': 'GUILD', 'url': 'https://www.guildofstudents.com/ents/event/14025/', 'title': 'Community Breakfast'}
